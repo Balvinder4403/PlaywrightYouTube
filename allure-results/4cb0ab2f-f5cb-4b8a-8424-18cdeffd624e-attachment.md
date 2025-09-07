@@ -1,0 +1,214 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6] [cursor=pointer]:
+        - img "logo" [ref=e7] [cursor=pointer]
+        - heading "Learn Automation Courses" [level=1] [ref=e8] [cursor=pointer]
+      - generic [ref=e9]:
+        - button "Cart" [ref=e10] [cursor=pointer]
+        - generic [ref=e12] [cursor=pointer]: Manage
+        - img "menu" [ref=e13] [cursor=pointer]
+        - generic [ref=e14]:
+          - generic [ref=e15]:
+            - text: Learn Automation Courses
+            - img "delete" [ref=e16] [cursor=pointer]
+          - generic [ref=e17]:
+            - link "Home" [ref=e18] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e19] [cursor=pointer]: Home
+            - link "Practise" [ref=e20] [cursor=pointer]:
+              - /url: /practise
+              - generic [ref=e21] [cursor=pointer]: Practise
+            - button "Sign out" [ref=e22] [cursor=pointer]
+  - generic [ref=e24]:
+    - heading "Welcome Admin Manager to Learn Automation Courses" [level=4] [ref=e25]
+    - generic [ref=e26]:
+      - generic [ref=e30]:
+        - generic [ref=e31]:
+          - heading "Java For Tester" [level=2] [ref=e32]
+          - paragraph [ref=e33]: Java For Tester...
+        - generic [ref=e34]:
+          - img "instructor" [ref=e35]
+          - text: Mukesh Otwani
+        - generic [ref=e36]:
+          - img "clock" [ref=e37]
+          - generic [ref=e38]: "Start:"
+          - text: Mon Feb 17 2025
+        - generic [ref=e39]:
+          - img "clock" [ref=e40]
+          - generic [ref=e41]: "Finish:"
+          - text: Mon Mar 17 2025
+        - generic [ref=e42]:
+          - text: "Price:"
+          - generic [ref=e43]: ₹500
+        - button "Add to Cart right arrow" [ref=e44] [cursor=pointer]:
+          - text: Add to Cart
+          - img "right arrow" [ref=e45] [cursor=pointer]
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - heading "Selenium For Web Automation" [level=2] [ref=e51]
+          - paragraph [ref=e52]: Selenium For Web Automation...
+        - generic [ref=e53]:
+          - img "instructor" [ref=e54]
+          - text: Mukesh Otwani
+        - generic [ref=e55]:
+          - img "clock" [ref=e56]
+          - generic [ref=e57]: "Start:"
+          - text: Mon Feb 17 2025
+        - generic [ref=e58]:
+          - img "clock" [ref=e59]
+          - generic [ref=e60]: "Finish:"
+          - text: Mon Mar 17 2025
+        - generic [ref=e61]:
+          - text: "Price:"
+          - generic [ref=e62]: ₹1500
+        - button "Add to Cart right arrow" [ref=e63] [cursor=pointer]:
+          - text: Add to Cart
+          - img "right arrow" [ref=e64] [cursor=pointer]
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - heading "XXXX_Demo" [level=2] [ref=e70]
+          - paragraph [ref=e71]: XXXX_Demo...
+        - generic [ref=e72]:
+          - img "instructor" [ref=e73]
+          - text: XXXX_Demo
+        - generic [ref=e74]:
+          - img "clock" [ref=e75]
+          - generic [ref=e76]: "Start:"
+          - text: Wed Sep 03 2025
+        - generic [ref=e77]:
+          - img "clock" [ref=e78]
+          - generic [ref=e79]: "Finish:"
+          - text: Fri Oct 03 2025
+        - generic [ref=e80]:
+          - text: "Price:"
+          - generic [ref=e81]: ₹10000
+        - button "Add to Cart right arrow" [ref=e82] [cursor=pointer]:
+          - text: Add to Cart
+          - img "right arrow" [ref=e83] [cursor=pointer]
+      - generic [ref=e87]:
+        - generic [ref=e88]:
+          - heading "XXXX_Demo1" [level=2] [ref=e89]
+          - paragraph [ref=e90]: XXXX_Demo1...
+        - generic [ref=e91]:
+          - img "instructor" [ref=e92]
+          - text: XXXX_Demo1
+        - generic [ref=e93]:
+          - img "clock" [ref=e94]
+          - generic [ref=e95]: "Start:"
+          - text: Wed Sep 03 2025
+        - generic [ref=e96]:
+          - img "clock" [ref=e97]
+          - generic [ref=e98]: "Finish:"
+          - text: Fri Oct 03 2025
+        - generic [ref=e99]:
+          - text: "Price:"
+          - generic [ref=e100]: ₹10000
+        - button "Add to Cart right arrow" [ref=e101] [cursor=pointer]:
+          - text: Add to Cart
+          - img "right arrow" [ref=e102] [cursor=pointer]
+      - generic [ref=e106]:
+        - generic [ref=e107]:
+          - heading "XXXX_Demo2" [level=2] [ref=e108]
+          - paragraph [ref=e109]: XXXX_Demo2...
+        - generic [ref=e110]:
+          - img "instructor" [ref=e111]
+          - text: XXXX_Demo2
+        - generic [ref=e112]:
+          - img "clock" [ref=e113]
+          - generic [ref=e114]: "Start:"
+          - text: Wed Sep 03 2025
+        - generic [ref=e115]:
+          - img "clock" [ref=e116]
+          - generic [ref=e117]: "Finish:"
+          - text: Fri Oct 03 2025
+        - generic [ref=e118]:
+          - text: "Price:"
+          - generic [ref=e119]: ₹10000
+        - button "Add to Cart right arrow" [ref=e120] [cursor=pointer]:
+          - text: Add to Cart
+          - img "right arrow" [ref=e121] [cursor=pointer]
+      - generic [ref=e125]:
+        - generic [ref=e126]:
+          - heading "XXXX_Demo3" [level=2] [ref=e127]
+          - paragraph [ref=e128]: XXXX_Demo3...
+        - generic [ref=e129]:
+          - img "instructor" [ref=e130]
+          - text: XXXX_Demo3
+        - generic [ref=e131]:
+          - img "clock" [ref=e132]
+          - generic [ref=e133]: "Start:"
+          - text: Wed Sep 03 2025
+        - generic [ref=e134]:
+          - img "clock" [ref=e135]
+          - generic [ref=e136]: "Finish:"
+          - text: Fri Oct 03 2025
+        - generic [ref=e137]:
+          - text: "Price:"
+          - generic [ref=e138]: ₹10000
+        - button "Add to Cart right arrow" [ref=e139] [cursor=pointer]:
+          - text: Add to Cart
+          - img "right arrow" [ref=e140] [cursor=pointer]
+      - generic [ref=e144]:
+        - generic [ref=e145]:
+          - heading "XXXX_Demo4" [level=2] [ref=e146]
+          - paragraph [ref=e147]: XXXX_Demo4...
+        - generic [ref=e148]:
+          - img "instructor" [ref=e149]
+          - text: XXXX_Demo4
+        - generic [ref=e150]:
+          - img "clock" [ref=e151]
+          - generic [ref=e152]: "Start:"
+          - text: Wed Sep 03 2025
+        - generic [ref=e153]:
+          - img "clock" [ref=e154]
+          - generic [ref=e155]: "Finish:"
+          - text: Fri Oct 03 2025
+        - generic [ref=e156]:
+          - text: "Price:"
+          - generic [ref=e157]: ₹10000
+        - button "Add to Cart right arrow" [ref=e158] [cursor=pointer]:
+          - text: Add to Cart
+          - img "right arrow" [ref=e159] [cursor=pointer]
+      - generic [ref=e163]:
+        - generic [ref=e164]:
+          - heading "xy" [level=2] [ref=e165]
+          - paragraph [ref=e166]: DESCR...
+        - generic [ref=e167]:
+          - img "instructor" [ref=e168]
+          - text: XYZK
+        - generic [ref=e169]:
+          - img "clock" [ref=e170]
+          - generic [ref=e171]: "Start:"
+          - text: Sat Sep 06 2025
+        - generic [ref=e172]:
+          - img "clock" [ref=e173]
+          - generic [ref=e174]: "Finish:"
+          - text: Mon Oct 06 2025
+        - generic [ref=e175]:
+          - text: "Price:"
+          - generic [ref=e176]: ₹2000
+        - button "Add to Cart right arrow" [ref=e177] [cursor=pointer]:
+          - text: Add to Cart
+          - img "right arrow" [ref=e178] [cursor=pointer]
+  - generic [ref=e180]:
+    - generic [ref=e181]:
+      - heading "Learn Automation By Mukesh Otwani" [level=3] [ref=e182]
+      - heading "©2023 All rights reserved" [level=2] [ref=e183]
+    - generic [ref=e184] [cursor=pointer]:
+      - link [ref=e185] [cursor=pointer]:
+        - /url: https://youtube.com/MukeshOtwani
+        - img [ref=e186] [cursor=pointer]
+      - link [ref=e189] [cursor=pointer]:
+        - /url: https://twitter.com/MukeshOtwani
+        - img [ref=e190] [cursor=pointer]
+      - link [ref=e192] [cursor=pointer]:
+        - /url: https://www.linkedin.com/in/mukesh-otwani-93631b99/
+        - img [ref=e193] [cursor=pointer]
+      - link [ref=e195] [cursor=pointer]:
+        - /url: https://www.facebook.com/groups/256655817858291
+        - img [ref=e196] [cursor=pointer]
+```
